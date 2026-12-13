@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Weizhe Han
 
-<!--
-**hanweizhe95/hanweizhe95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a mechanical engineer and Columbia graduate, currently an AVP software developer in the automotive industry. I'm enthusiastic about robotics and self-driving vehicles, and interested in the intersection of software and engineering.
 
-Here are some ideas to get you started:
+## Areas of interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Robotics and autonomous vehicles
+- Automotive software
+- Mechanical and software engineering
+
+## Selected projects
+
+- [wire-control](https://github.com/hanweizhe95/wire-control) · QML
+- [cantest](https://github.com/hanweizhe95/cantest) · C
+- [super_vivi](https://github.com/hanweizhe95/super_vivi) · Python
+- [3d_models](https://github.com/hanweizhe95/3d_models)
+
+Feel free to explore my repositories for more.
